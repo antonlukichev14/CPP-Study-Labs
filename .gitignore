@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+out/
+cmake-build-*/
+
+# IDE
+.vs/
+.idea/
+.vscode/
+CMakeUserPresets.json
+
+# Compiled files
+*.exe
+*.obj
+*.pdb
+*.ilk
