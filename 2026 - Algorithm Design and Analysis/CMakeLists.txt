@@ -9,3 +9,4 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 include(CTest)
 
 add_subdirectory(lab01-Hammurabi)
+add_subdirectory(lab02-DynamicArray)
