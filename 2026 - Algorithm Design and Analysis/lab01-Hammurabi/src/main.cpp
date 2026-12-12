@@ -1,6 +1,6 @@
 #include <iostream>
+#include "game.h"
 
 int main() {
-    std::cout << "Hello, World!\n";
-    return 0;
+    return game::Run();
 }
