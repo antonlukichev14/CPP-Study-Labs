@@ -1,0 +1,6 @@
+build=Release
+compiler=MSVC 195237032
+generator=std::mt19937
+distribution=uniform_int_distribution<int>
+seed=20261219
+trials_per_specification=1000000

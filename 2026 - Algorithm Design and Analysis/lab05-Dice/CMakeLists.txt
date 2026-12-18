@@ -1,0 +1,20 @@
+add_library(dice_core src/dice.cpp)
+target_include_directories(dice_core PUBLIC include)
+target_compile_features(dice_core PUBLIC cxx_std_20)
+
+add_executable(lab05 src/main.cpp)
+target_link_libraries(lab05 PRIVATE dice_core)
+
+add_executable(lab05_experiment experiments/distribution_experiment.cpp)
+target_link_libraries(lab05_experiment PRIVATE dice_core)
+target_compile_definitions(lab05_experiment PRIVATE LAB05_BUILD_TYPE="$<CONFIG>")
+
+if(BUILD_TESTING)
+    if(NOT TARGET GTest::gtest_main)
+        find_package(GTest CONFIG REQUIRED)
+    endif()
+    add_executable(lab05_tests tests/dice_tests.cpp)
+    target_link_libraries(lab05_tests PRIVATE dice_core GTest::gtest_main)
+    include(GoogleTest)
+    gtest_discover_tests(lab05_tests TEST_PREFIX dice.)
+endif()

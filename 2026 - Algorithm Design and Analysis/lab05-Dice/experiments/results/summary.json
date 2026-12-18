@@ -1,0 +1,73 @@
+{
+  "experiment_date": "2026-12-19",
+  "environment": {
+    "build": "Release",
+    "compiler": "MSVC 195237032",
+    "generator": "std::mt19937",
+    "distribution": "uniform_int_distribution<int>",
+    "seed": "20261219",
+    "trials_per_specification": "1000000"
+  },
+  "distributions": [
+    {
+      "specification": "1d6",
+      "trials": 1000000,
+      "shape": "равномерное",
+      "sample_mean": 3.5009789999999996,
+      "theoretical_mean": 3.5,
+      "sample_variance": 2.920723041559,
+      "theoretical_variance": 2.9166666666666665,
+      "max_absolute_probability_error": 0.0007476666666666465
+    },
+    {
+      "specification": "2d6",
+      "trials": 1000000,
+      "shape": "треугольное",
+      "sample_mean": 7.0012110000000005,
+      "theoretical_mean": 7.0,
+      "sample_variance": 5.835457533479,
+      "theoretical_variance": 5.833333333333333,
+      "max_absolute_probability_error": 0.0008188888888888968
+    },
+    {
+      "specification": "3d6",
+      "trials": 1000000,
+      "shape": "колоколообразное",
+      "sample_mean": 10.504275,
+      "theoretical_mean": 10.5,
+      "sample_variance": 8.754049724375,
+      "theoretical_variance": 8.75,
+      "max_absolute_probability_error": 0.0006237407407407441
+    },
+    {
+      "specification": "1d10",
+      "trials": 1000000,
+      "shape": "равномерное",
+      "sample_mean": 5.498721,
+      "theoretical_mean": 5.5,
+      "sample_variance": 8.245322364159,
+      "theoretical_variance": 8.25,
+      "max_absolute_probability_error": 0.0005370000000000097
+    },
+    {
+      "specification": "2d10",
+      "trials": 1000000,
+      "shape": "треугольное",
+      "sample_mean": 10.995049999999999,
+      "theoretical_mean": 11.0,
+      "sample_variance": 16.503675497499998,
+      "theoretical_variance": 16.5,
+      "max_absolute_probability_error": 0.0005380000000000107
+    },
+    {
+      "specification": "3d10",
+      "trials": 1000000,
+      "shape": "колоколообразное",
+      "sample_mean": 16.503471,
+      "theoretical_mean": 16.5,
+      "sample_variance": 24.775945952159,
+      "theoretical_variance": 24.75,
+      "max_absolute_probability_error": 0.0005000000000000004
+    }
+  ]
+}
