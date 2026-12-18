@@ -10,3 +10,4 @@ include(CTest)
 
 add_subdirectory(lab01-Hammurabi)
 add_subdirectory(lab02-DynamicArray)
+add_subdirectory(lab03-QuickSort)

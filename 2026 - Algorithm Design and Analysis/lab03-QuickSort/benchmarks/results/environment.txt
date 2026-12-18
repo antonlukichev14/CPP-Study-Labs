@@ -1,0 +1,8 @@
+build=Release
+compiler=MSVC 195237032
+processor=Intel64 Family 6 Model 191 Stepping 2, GenuineIntel
+logical_processors=16
+seed=20261218
+rounds=7
+clock=steady_clock
+unit=nanoseconds per array

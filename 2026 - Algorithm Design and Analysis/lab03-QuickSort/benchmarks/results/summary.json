@@ -1,0 +1,34 @@
+{
+  "measurement_date": "2026-12-18",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13400F",
+  "os": "Windows-11-10.0.26200-SP0",
+  "build_environment": {
+    "build": "Release",
+    "compiler": "MSVC 195237032",
+    "processor": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+    "logical_processors": "16",
+    "seed": "20261218",
+    "rounds": "7",
+    "clock": "steady_clock",
+    "unit": "nanoseconds per array"
+  },
+  "selected_threshold": 96,
+  "crossover_bracket": [
+    192,
+    256
+  ],
+  "mean_median_ns_per_element": {
+    "4": 46.20838165283203,
+    "8": 44.63911056518555,
+    "12": 42.34781265258789,
+    "16": 41.71342849731445,
+    "24": 40.14997482299805,
+    "32": 40.73200225830078,
+    "48": 38.75446319580078,
+    "64": 38.49372863769531,
+    "96": 38.42630386352539,
+    "128": 38.95244598388672
+  },
+  "best_measured_threshold": 96,
+  "matplotlib_version": "3.11.2"
+}
