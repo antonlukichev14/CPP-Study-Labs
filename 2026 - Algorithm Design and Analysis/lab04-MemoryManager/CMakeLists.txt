@@ -1,0 +1,20 @@
+if(NOT WIN32)
+    message(FATAL_ERROR "lab04-MemoryManager uses the Windows VirtualAlloc API")
+endif()
+
+add_library(memory_allocator src/memory_allocator.cpp)
+target_include_directories(memory_allocator PUBLIC include)
+target_compile_features(memory_allocator PUBLIC cxx_std_20)
+
+add_executable(lab04 src/main.cpp)
+target_link_libraries(lab04 PRIVATE memory_allocator)
+
+if(BUILD_TESTING)
+    if(NOT TARGET GTest::gtest_main)
+        find_package(GTest CONFIG REQUIRED)
+    endif()
+    add_executable(lab04_tests tests/memory_allocator_tests.cpp)
+    target_link_libraries(lab04_tests PRIVATE memory_allocator GTest::gtest)
+    include(GoogleTest)
+    gtest_discover_tests(lab04_tests TEST_PREFIX memory_manager.)
+endif()
